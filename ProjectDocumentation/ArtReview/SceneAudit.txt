@@ -1,0 +1,13 @@
+PASS  Saved and reloaded main scene
+PASS  Realtime lighting asset
+PASS  Terrain and collider share the edited heightmap
+PASS  Terrain data reference
+PASS  Sky in the closing render
+PASS  Global volume
+PASS  92 unique Flat Kit material copies in use
+PASS  Base color, albedo map, scale and offset on 92 converted surfaces. Mismatches 0
+PASS  84 looping systems
+PASS  Added source and adapted prefabs and materials. Errors 0
+PASS  18 cameras markers and opening pose
+PASS  Plaza reserved markers 9, nearest added plant pivot to centre 14.87 m
+PASS  B to D route has 18 markers and a maximum height change of 0.126 m per segment

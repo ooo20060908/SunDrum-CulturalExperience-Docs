@@ -1,0 +1,6 @@
+conflicts []
+shaders [WindowsPath('SunDrum_CulturalExperience/Library/PackageCache/com.unity.render-pipelines.universal@14.0.12/Shaders/Particles/ParticlesUnlit.shader.meta')] [WindowsPath('SunDrum_CulturalExperience/Library/PackageCache/com.unity.render-pipelines.universal@14.0.12/Shaders/Particles/ParticlesLit.shader.meta')]
+orphan GUIDs 0 defaultdict(<class 'set'>, {})
+Assets 1304 changed 2 ['Assets\\SunDrumProject\\Scenes\\SunDrum_MainWorld.unity', 'Assets\\SunDrumProject\\Editor\\CameraTools\\Views.cs'] absent []
+ProjectSettings 23 changed 0 [] absent []
+Packages 2 changed 0 [] absent []

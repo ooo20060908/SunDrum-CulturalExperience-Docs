@@ -1,0 +1,14 @@
+Validation Assets/SunDrumProject/Scenes/SunDrum_MainWorld.unity | Unity 2022.3.62f3c1 | 2026-12-15 14:15:27
+Objects 32914, Prefab instances 8102, unique meshes 1047, renderer materials 188, active cameras 1, listeners 1, camera markers 18
+Camera (0.00, 1.69, -7.15) | GPU NVIDIA GeForce RTX 4060 Laptop GPU
+TL_ForestGround_01 mean 0.162
+TL_Grass_01 mean 0.379
+TL_TerrainMoss_01 mean 0.200
+TL_Soil_01 mean 0.050
+TL_Rock_01 mean 0.209
+02_Area_A_Opening  5394
+03_Area_B_Goddess  4505
+04_Area_C1_Culture  2806
+05_Area_C2_DrumWorkshop  4818
+06_Area_D_RitualPlaza  5255
+Errors 0

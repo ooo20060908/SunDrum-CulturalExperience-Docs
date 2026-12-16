@@ -1,0 +1,31 @@
+Unity 2022.3.62f3c1, PlayMode True, Assets/SunDrumProject/Scenes/SunDrum_MainWorld.unity, NVIDIA GeForce RTX 4060 Laptop GPU, listeners 1
+Camera_A_Opening frame 12  emitters 71/84  particles 1110
+Camera_B_Goddess frame 19  emitters 81/84  particles 1369
+Camera_A_MythReturn frame 26  emitters 71/84  particles 1112
+Camera_C_TransitionStart frame 33  emitters 73/84  particles 1139
+Camera_C_TransitionEnd frame 40  emitters 72/84  particles 1124
+Camera_C_Culture frame 47  emitters 71/84  particles 1110
+Camera_C_DrumWorkshop frame 54  emitters 55/84  particles 933
+Camera_D_Plaza frame 61  emitters 80/84  particles 1372
+Camera_D_PlazaOverview frame 68  emitters 63/84  particles 1111
+Camera_World_Aerial frame 75  emitters 0/84  particles 0
+Camera_E_Sky frame 82  emitters 65/84  particles 1027
+Camera_E_Stream frame 89  emitters 72/84  particles 1134
+Camera_E_Blossom frame 96  emitters 71/84  particles 1094
+Camera_E_Motes frame 103  emitters 84/84  particles 1431
+Camera_E_Cascade frame 110  emitters 82/84  particles 1410
+Camera_B_OriginalLens frame 117  emitters 81/84  particles 1377
+Camera_D_TreeLine frame 124  emitters 79/84  particles 1346
+Camera_B_CreekWalk frame 131  emitters 82/84  particles 1426
+clip A_Opening / 132
+clip E_Stream / 210
+clip E_Blossom / 288
+clip B_Goddess / 366
+clip E_Cascade / 444
+clip E_Motes / 522
+clip C_Culture / 600
+clip C_DrumWorkshop / 678
+clip D_Plaza / 756
+Animation OFF motion=0 wind=0 paused=80
+Animation ON motion=1 wind=0.215 playing=80
+Recorded 648 frames at 24 fps 1920x1080, Unity frame 836

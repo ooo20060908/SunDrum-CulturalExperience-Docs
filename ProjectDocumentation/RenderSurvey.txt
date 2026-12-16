@@ -1,0 +1,13 @@
+SunDrum_MainWorld | 1920 x 1080 | NVIDIA GeForce RTX 4060 Laptop GPU
+Editor batch. Camera.Render x 30 per fixed position after warm-up. Includes a final GPU readback. Not player FPS.
+A_Opening  28.89 ms/render
+B_Goddess  31.59 ms/render
+C_Culture  32.92 ms/render
+C_DrumWorkshop  30.99 ms/render
+D_Plaza  34.15 ms/render
+Route checks every 0.10 m. Terrain clearance and collider overlap in a 0.12 m radius.
+Path_A_To_B  min ground clearance 1.63 m, collider hits 0 
+Path_A_To_C1  min ground clearance 1.63 m, collider hits 0 
+Path_C1_To_C2  min ground clearance 1.89 m, collider hits 0 
+Path_C1_ExhibitWalk  min ground clearance 1.60 m, collider hits 0 
+Opening drum center x 0.299 center-plane height 0.459
