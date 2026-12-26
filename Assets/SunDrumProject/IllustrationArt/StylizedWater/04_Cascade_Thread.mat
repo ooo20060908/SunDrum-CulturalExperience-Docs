@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 04_Cascade_Thread
+  m_Shader: {fileID: 4800000, guid: 4313ff0d1781e2f4685027452ae4d956, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _FALLING
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2982
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _Alpha: 0.99
+    - _Curl: 0.985
+    - _Edge: 0.096
+    - _Fall: 1
+    - _Glint: 0.85
+    - _Scale: 0.52
+    - _Speed: 0.93
+    - _Tide: 0.66
+    m_Colors:
+    - _Gilt: {r: 0.96862745, g: 0.7137255, b: 0.42745098, a: 1}
+    - _Ink: {r: 0.5058824, g: 0.2784314, b: 0.2, a: 1}
+    - _Light: {r: 1, g: 0.9411765, b: 0.73333335, a: 1}
+    - _Shadow: {r: 0.8509804, g: 0.5803922, b: 0.4117647, a: 1}
+    - _Sky: {r: 0.9843137, g: 0.89411765, b: 0.6392157, a: 1}
+    - _Wash: {r: 0.9529412, g: 0.7490196, b: 0.5176471, a: 1}
+  m_BuildTextureStacks: []

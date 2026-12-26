@@ -1,0 +1,75 @@
+Unity 2022.3.62f3c1 · SunDrum_Experience · Play Mode
+STORY PASS Play Mode, one active camera
+STORY PASS no missing scripts
+STORY PASS subject renderers
+STORY PASS simultaneous keyboard strokes ignored
+STORY PASS start home
+STORY PASS cycle 1
+STORY PASS cycle 2
+STORY PASS cycle 3
+STORY PASS cycle 4
+STORY PASS cycle 5
+STORY PASS forest
+STORY PASS Goddess
+STORY PASS ignore during wave
+STORY PASS early left 1
+STORY PASS single right 1
+STORY PASS early left 2
+STORY PASS single right 2
+STORY PASS early left 3
+STORY PASS single right 3
+STORY PASS early left 4
+STORY PASS single right 4
+STORY PASS extra right ignored
+STORY PASS restored
+STORY PASS two orbs reach clearing
+STORY PASS exhibit pan complete
+STORY PASS exhibit 1
+STORY PASS exhibit 2
+STORY PASS exhibit 3
+STORY PASS exhibit 4
+STORY PASS exhibit guard
+STORY PASS exhibit 5
+STORY PASS exhibit 6
+STORY PASS exhibit 7
+STORY PASS exhibit 8
+STORY PASS exhibit 9
+STORY PASS exhibit 10
+STORY PASS exhibit 11
+STORY PASS exhibit 12
+STORY PASS workshop
+STORY PASS craft 1
+STORY PASS craft 2
+STORY PASS no early offering
+STORY PASS offering 1
+STORY PASS offering 2
+STORY PASS offering 3
+STORY PASS offering 4
+STORY PASS beat lesson
+STORY PASS dance cards
+STORY PASS card 1
+STORY PASS card 2
+STORY PASS card 3
+STORY PASS card 4
+STORY PASS card 5
+STORY PASS cards guard
+STORY PASS card 6
+STORY PASS ready
+STORY PASS countdown 3
+STORY PASS countdown 2
+STORY PASS countdown 1
+STORY PASS countdown 0
+STORY PASS auto preview
+STORY PASS full reset
+STORY PASS second session
+STORY PASS reset mid-wave
+STORY PASS editor shortcut
+STORY DONE
+STORY HIT 29 Goddess 0
+STORY HIT 207 Rain 0
+STORY HIT 243 Rain 1
+STORY HIT 284 Rain 2
+STORY HIT 325 Rain 3
+STORY HIT 366 Rain 4
+STORY HIT 531 Portrait 0
+STORY COMPLETE 775

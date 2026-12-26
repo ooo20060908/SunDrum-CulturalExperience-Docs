@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Tamarind_West
+  m_Shader: {fileID: 4800000, guid: d7836fc43bb6c1445880d2d97215c594, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Woodgrain:
+        m_Texture: {fileID: 2800000, guid: b83aa6f051b88ca4f8b46c1a84fc150c, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Density: 1.06
+    - _Glaze: 0.27
+    m_Colors:
+    - _Copper: {r: 0.5176471, g: 0.23137255, b: 0.15686275, a: 1}
+    - _Dusk: {r: 0.24313726, g: 0.11372549, b: 0.09803922, a: 1}
+    - _Ink: {r: 0.10980392, g: 0.047058824, b: 0.050980393, a: 1}
+    - _Key: {r: 0.79, g: 0.53, b: -0.43, a: 0}
+    - _Leaf: {r: 0.8352941, g: 0.34117648, b: 0.16078432, a: 1}
+    - _LightLeaf: {r: 0.9647059, g: 0.5372549, b: 0.24705882, a: 1}
+    - _Rim: {r: 0.94509804, g: 0.63529414, b: 0.32156864, a: 1}
+    - _Wood: {r: 0.3764706, g: 0.16078432, b: 0.12156863, a: 1}
+  m_BuildTextureStacks: []

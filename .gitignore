@@ -1,0 +1,38 @@
+# Unity local output
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild*/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Backups/
+/SourceArt/
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.log
+.DS_Store
+Thumbs.db
+.env*
+*.keystore
+*.jks
+*.pfx
+*.p12
+*.pem
+*.key
+*.unitypackage
+*.zip
+*.rar
+*.7z
+# Licensed packages and dependent prefab variants
+/Assets/FlatKit*
+/Assets/TriForge Assets*
+/Assets/PolygonNatureBiomes*
+/Assets/SunDrumProject/ArtEnhancement/EnvironmentFX/Prefabs*
+/Assets/SunDrumProject/ArtEnhancement/FantasyPlants/**/*.prefab*
+/Assets/SunDrumProject/IllustrationArt/InkMaps/Frame 93.png*
